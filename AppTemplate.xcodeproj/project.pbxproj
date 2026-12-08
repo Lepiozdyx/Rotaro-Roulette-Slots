@@ -309,7 +309,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Rotaro Roulette & Slots";
-				INFOPLIST_KEY_NSCameraUsageDescription = "The app uses your camera so you can take a new profile photo.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The app can use your camera to scan QR codes, provided you have granted the necessary permission.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -345,7 +345,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Rotaro Roulette & Slots";
-				INFOPLIST_KEY_NSCameraUsageDescription = "The app uses your camera so you can take a new profile photo.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The app can use your camera to scan QR codes, provided you have granted the necessary permission.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

@@ -210,7 +210,7 @@ struct VisitTicket: View {
                 HStack {
                     HStack(spacing: 6) {
                         LuxIcon(.crown, size: 14, color: Lux.g2)
-                        Text("Rotaro").luxLabel(size: 10)
+                        Text("Rotaro Roulette & Slots").luxLabel(size: 10)
                     }
                     Spacer()
                     StatusChip(text: booking.phase() == .live ? "Happening now" : "Valid",
@@ -372,7 +372,7 @@ struct FullScreenQRView: View {
         ZStack {
             LinearGradient(colors: [Lux.ivory, Color(hex: 0xE6D9BF)], startPoint: .top, endPoint: .bottom).ignoresSafeArea()
             VStack(spacing: 18) {
-                Text("Rotaro").luxLabel(Lux.g3, size: 11)
+                Text("Rotaro Roulette & Slots").luxLabel(Lux.g3, size: 11)
                 Text(title).font(LuxFont.display(34)).foregroundStyle(Lux.bg1).multilineTextAlignment(.center)
                 Text(subtitle).font(LuxFont.text(15, .medium)).foregroundStyle(Lux.bg1.opacity(0.7))
                 if let img = QR.image(payload) {

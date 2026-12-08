@@ -10,7 +10,7 @@ struct OnboardingView: View {
             HStack {
                 HStack(spacing: 8) {
                     LuxIcon(.crown, size: 18, color: Lux.g2)
-                    Text("Rotaro").font(LuxFont.display(19)).foregroundStyle(Lux.ivory)
+                    Text("Rotaro Roulette & Slots").font(LuxFont.display(19)).foregroundStyle(Lux.ivory)
                 }
                 Spacer()
                 if page < 2 {
