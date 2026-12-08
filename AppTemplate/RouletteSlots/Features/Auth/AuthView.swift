@@ -21,8 +21,7 @@ struct AuthView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 0) {
-                hero
-                brand
+                ClubWelcomeHeader()
                 LuxSegmented(options: [(Mode.signIn, "Sign in"), (Mode.register, "New profile")], selection: $mode)
                     .padding(.top, 26)
                     .padding(.bottom, 18)
@@ -118,54 +117,6 @@ struct AuthView: View {
         }
     }
 
-    // MARK: Pieces
-
-    // Decorative layer lives in an overlay so it never widens the form.
-    private var hero: some View {
-        Color.clear
-            .frame(height: 300)
-            .overlay(alignment: .top) {
-                ZStack(alignment: .top) {
-                    DecoFan(rays: 25)
-                        .stroke(Lux.g2.opacity(0.14), lineWidth: 0.8)
-                        .frame(width: 560, height: 280)
-                        .offset(y: 10)
-                    RouletteWheel(rpm: 2.2, ball: true)
-                        .frame(width: 440, height: 440)
-                        .offset(y: -170)
-                }
-                .frame(width: 560, height: 300, alignment: .top)
-                .mask(LinearGradient(stops: [.init(color: .black, location: 0.0),
-                                             .init(color: .black, location: 0.6),
-                                             .init(color: .clear, location: 0.97)],
-                                     startPoint: .top, endPoint: .bottom))
-            }
-    }
-
-    private var brand: some View {
-        VStack(spacing: 10) {
-            DecoDivider(width: 170)
-            VStack(spacing: 0) {
-                Text("Rotaro")
-                    .font(LuxFont.display(46))
-                    .foregroundStyle(Lux.ivory)
-                Text("Roulette & Slots")
-                    .font(LuxFont.display(30))
-                    .foregroundStyle(Lux.ivory.opacity(0.92))
-            }
-            .minimumScaleFactor(0.8)
-            .lineLimit(1)
-            .accessibilityElement(children: .combine)
-            .accessibilityLabel("Rotaro Roulette & Slots")
-            Text("Private Club · Est. 1924")
-                .font(LuxFont.text(11, .demibold))
-                .tracking(4)
-                .textCase(.uppercase)
-                .foregroundStyle(Lux.g2)
-        }
-        .appearIn(0.1)
-    }
-
     // MARK: Validation
 
     private var emailValid: Bool {
@@ -224,6 +175,61 @@ struct AuthView: View {
             withAnimation(.linear(duration: 0.45)) { shake += 1 }
             Haptics.warning()
         }
+    }
+}
+
+struct ClubWelcomeHeader: View {
+    var body: some View {
+        VStack(spacing: 0) {
+            hero
+            brand
+        }
+    }
+
+    // Decorative layer lives in an overlay so it never widens the form.
+    private var hero: some View {
+        Color.clear
+            .frame(height: 300)
+            .overlay(alignment: .top) {
+                ZStack(alignment: .top) {
+                    DecoFan(rays: 25)
+                        .stroke(Lux.g2.opacity(0.14), lineWidth: 0.8)
+                        .frame(width: 560, height: 280)
+                        .offset(y: 10)
+                    RouletteWheel(rpm: 2.2, ball: true)
+                        .frame(width: 440, height: 440)
+                        .offset(y: -170)
+                }
+                .frame(width: 560, height: 300, alignment: .top)
+                .mask(LinearGradient(stops: [.init(color: .black, location: 0.0),
+                                             .init(color: .black, location: 0.6),
+                                             .init(color: .clear, location: 0.97)],
+                                     startPoint: .top, endPoint: .bottom))
+            }
+    }
+
+    private var brand: some View {
+        VStack(spacing: 10) {
+            DecoDivider(width: 170)
+            VStack(spacing: 0) {
+                Text("Rotaro")
+                    .font(LuxFont.display(46))
+                    .foregroundStyle(Lux.ivory)
+                Text("Roulette & Slots")
+                    .font(LuxFont.display(30))
+                    .foregroundStyle(Lux.ivory.opacity(0.92))
+            }
+            .minimumScaleFactor(0.8)
+            .lineLimit(1)
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel("Rotaro Roulette & Slots")
+            Text("Private Club · Est. 1924")
+                .font(LuxFont.text(11, .demibold))
+                .tracking(4)
+                .textCase(.uppercase)
+                .foregroundStyle(Lux.g2)
+        }
+        .appearIn(0.1)
     }
 }
 

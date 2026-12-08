@@ -26,39 +26,28 @@ struct LaunchView: View {
 }
 
 private struct LoadingView: View {
-    @State private var isPulsing = false
-
     var body: some View {
-        if let icon = UIImage(named: "icon") {
-            Image(uiImage: icon)
-                .resizable()
-                .scaledToFit()
-                .frame(maxWidth: 250, maxHeight: 250)
-                .scaleEffect(isPulsing ? 0.85 : 1.05)
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background {
-                    Color.clear
-                        .overlay {
-                            Image(uiImage: icon)
-                                .resizable()
-                                .scaledToFill()
-                        }
-                        .clipped()
-                        .overlay {
-                            Rectangle()
-                                .fill(.regularMaterial)
-                                .opacity(0.8)
-                        }
-                        .ignoresSafeArea()
+        VStack(spacing: 0) {
+            ClubWelcomeHeader()
+
+            loadingTitle
+                .foregroundStyle(Lux.gold)
+                .overlay {
+                    SheenSweep(period: 2.8)
+                        .mask { loadingTitle }
                 }
-                .onAppear {
-                    withAnimation(.easeInOut(duration: 1).repeatForever(autoreverses: true)) {
-                        isPulsing = true
-                    }
-                }
-        } else {
-            ProgressView()
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
+        .padding(.horizontal, 24)
+        .ignoresSafeArea(.container, edges: .top)
+        .background(FeltBackground())
+        .preferredColorScheme(.dark)
+    }
+
+    private var loadingTitle: some View {
+        Text("Loading...")
+            .font(LuxFont.display(38))
+            .lineLimit(1)
+            .minimumScaleFactor(0.8)
     }
 }
