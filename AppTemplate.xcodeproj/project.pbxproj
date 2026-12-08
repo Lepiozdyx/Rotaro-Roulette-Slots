@@ -310,7 +310,6 @@
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Rotaro Roulette & Slots";
 				INFOPLIST_KEY_NSCameraUsageDescription = "The app uses your camera so you can take a new profile photo.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app accesses your photo library so you can choose an existing photo for your profile.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -347,7 +346,6 @@
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Rotaro Roulette & Slots";
 				INFOPLIST_KEY_NSCameraUsageDescription = "The app uses your camera so you can take a new profile photo.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app accesses your photo library so you can choose an existing photo for your profile.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
